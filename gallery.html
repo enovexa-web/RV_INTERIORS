@@ -114,6 +114,32 @@ h1 span{display:block}h1 .l2{text-align:right}
 .js .foot .fu{opacity:0;transform:translateY(44px);transition:opacity .9s ease,transform 1s cubic-bezier(.22,1,.36,1);transition-delay:var(--d,0s)}
 .js .foot .fu.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.js .foot .fu{opacity:1;transform:none;transition:none}}
+
+.gallery{background:#efebe6;color:#33201a;padding:clamp(48px,6vw,96px) clamp(20px,2.4vw,40px) clamp(56px,7vw,110px)}
+.g-wrap{display:grid;grid-template-columns:minmax(0,.42fr) minmax(0,1fr);gap:clamp(28px,4vw,72px);align-items:start}
+.g-side{align-self:stretch}
+.g-sticky{position:sticky;top:120px}
+.g-label{font-size:clamp(16px,1.5vw,22px);font-weight:400;color:#5a443b;margin:0 0 clamp(20px,2.4vw,36px);text-transform:uppercase}
+.gallery h2{font-weight:400;text-transform:uppercase;font-size:clamp(34px,4.1vw,70px);line-height:1.02;letter-spacing:-.04em;margin:0}
+.g-note{margin:clamp(20px,2.4vw,36px) 0 0;max-width:340px;font-size:clamp(15px,1.2vw,19px);line-height:1.8;font-weight:300;letter-spacing:-.01em;color:#6b5a52}
+.g-count{margin:clamp(28px,3.5vw,56px) 0 0;font-size:clamp(14px,1.1vw,17px);letter-spacing:.08em;color:#5a443b}
+.g-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,3.2vw,52px) clamp(16px,2vw,32px)}
+.g-item{margin:0}.g-item.full{grid-column:1/-1}
+.g-frame{overflow:hidden;background:#e4ddd4}
+.g-item.full .g-frame{aspect-ratio:4/3}
+.g-item.half .g-frame{aspect-ratio:4/3}
+.g-item.half.portrait .g-frame{aspect-ratio:3/4}
+.g-item.portrait .g-frame{aspect-ratio:3/4}
+.g-item.tall .g-frame{aspect-ratio:1/2}
+.g-frame img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.4s cubic-bezier(.22,1,.36,1)}
+.g-item:hover .g-frame img{transform:scale(1.04)}
+.g-item figcaption{display:flex;align-items:baseline;gap:clamp(12px,1.4vw,20px);padding-top:14px;border-top:1px solid rgba(51,32,26,.18);margin-top:14px}
+.g-no{font-size:clamp(14px,1.1vw,17px);letter-spacing:.08em;color:var(--accent);font-weight:500}
+.g-title{font-size:clamp(15px,1.25vw,19px);font-weight:400;letter-spacing:-.01em}
+.g-room{margin-left:auto;font-size:clamp(13px,1vw,15px);font-weight:300;text-transform:uppercase;letter-spacing:.06em;color:#6b5a52;text-align:right}
+@media(min-width:561px){.g-item.offset{margin-top:clamp(24px,5vw,80px)}}
+@media(max-width:900px){.g-wrap{grid-template-columns:1fr}.g-sticky{position:static}.g-note{max-width:520px}}
+@media(max-width:560px){.g-grid{grid-template-columns:1fr}.g-item.half .g-frame{aspect-ratio:4/3}.g-item.portrait .g-frame{aspect-ratio:3/4}.g-item.tall .g-frame{aspect-ratio:1/2}.g-room{display:none}}
 </style></head><body>
 <div class="site-head" id="head">
 <div class="topbar">
@@ -136,6 +162,128 @@ h1 span{display:block}h1 .l2{text-align:right}
 <div class="copy"><h1><span class="fu">Our gallery</span><span class="l2 fu">Our projects</span></h1>
 <p class="fu">A look at the homes and workspaces we have designed and built across Kerala, from the first sketch to the finished space.</p></div>
 </header>
+<section class="gallery" id="projects">
+<div class="g-wrap">
+<aside class="g-side">
+<div class="g-sticky">
+<p class="g-label fu">Selected work</p>
+<h2 class="fu">Spaces<br>we have<br>built</h2>
+<p class="g-note fu">Kitchens, living rooms and bedrooms, custom made and finished on site.</p>
+<p class="g-count fu"><span>01</span> &mdash; <span>27</span></p>
+</div>
+</aside>
+<div class="g-grid">
+<figure class="g-item full fu">
+<div class="g-frame"><img src="gallery-01.jpg" width="1599" height="1200" loading="lazy" alt="TV &amp; Partition Unit - Living Area, RV Interiors project"></div>
+<figcaption><span class="g-no">01</span><span class="g-title">TV &amp; Partition Unit</span><span class="g-room">Living Area</span></figcaption>
+</figure>
+<figure class="g-item half portrait fu">
+<div class="g-frame"><img src="gallery-02.jpg" width="1200" height="1599" loading="lazy" alt="Display Shelf Unit - Living Area, RV Interiors project"></div>
+<figcaption><span class="g-no">02</span><span class="g-title">Display Shelf Unit</span><span class="g-room">Living Area</span></figcaption>
+</figure>
+<figure class="g-item half portrait fu">
+<div class="g-frame"><img src="gallery-03.jpg" width="1200" height="1599" loading="lazy" alt="Wardrobe with Dresser - Bedroom, RV Interiors project"></div>
+<figcaption><span class="g-no">03</span><span class="g-title">Wardrobe with Dresser</span><span class="g-room">Bedroom</span></figcaption>
+</figure>
+<figure class="g-item full fu">
+<div class="g-frame"><img src="gallery-04.jpg" width="1599" height="1200" loading="lazy" alt="Wardrobe, Side View - Bedroom, RV Interiors project"></div>
+<figcaption><span class="g-no">04</span><span class="g-title">Wardrobe, Side View</span><span class="g-room">Bedroom</span></figcaption>
+</figure>
+<figure class="g-item half fu">
+<div class="g-frame"><img src="gallery-05.jpg" width="1599" height="1200" loading="lazy" alt="Modular Kitchen, Corner - Kitchen, RV Interiors project"></div>
+<figcaption><span class="g-no">05</span><span class="g-title">Modular Kitchen, Corner</span><span class="g-room">Kitchen</span></figcaption>
+</figure>
+<figure class="g-item half fu">
+<div class="g-frame"><img src="gallery-06.jpg" width="1599" height="1200" loading="lazy" alt="Wall Cabinets &amp; Backsplash - Kitchen, RV Interiors project"></div>
+<figcaption><span class="g-no">06</span><span class="g-title">Wall Cabinets &amp; Backsplash</span><span class="g-room">Kitchen</span></figcaption>
+</figure>
+<figure class="g-item full fu">
+<div class="g-frame"><img src="gallery-07.jpg" width="1599" height="1200" loading="lazy" alt="TV Unit with Fluted Panel - Living Room, RV Interiors project"></div>
+<figcaption><span class="g-no">07</span><span class="g-title">TV Unit with Fluted Panel</span><span class="g-room">Living Room</span></figcaption>
+</figure>
+<figure class="g-item half fu">
+<div class="g-frame"><img src="gallery-08.jpg" width="1599" height="1200" loading="lazy" alt="L-Shaped Modular Kitchen - Kitchen, RV Interiors project"></div>
+<figcaption><span class="g-no">08</span><span class="g-title">L-Shaped Modular Kitchen</span><span class="g-room">Kitchen</span></figcaption>
+</figure>
+<figure class="g-item half fu">
+<div class="g-frame"><img src="gallery-09.jpg" width="1599" height="1200" loading="lazy" alt="Corner Sofa Seating - Living Room, RV Interiors project"></div>
+<figcaption><span class="g-no">09</span><span class="g-title">Corner Sofa Seating</span><span class="g-room">Living Room</span></figcaption>
+</figure>
+<figure class="g-item full fu">
+<div class="g-frame"><img src="gallery-10.jpg" width="1599" height="1200" loading="lazy" alt="TV Wall &amp; Lounge - Living Room, RV Interiors project"></div>
+<figcaption><span class="g-no">10</span><span class="g-title">TV Wall &amp; Lounge</span><span class="g-room">Living Room</span></figcaption>
+</figure>
+<figure class="g-item half portrait fu">
+<div class="g-frame"><img src="gallery-11.jpg" width="1200" height="1599" loading="lazy" alt="Partition Unit with Planters - Kitchen, RV Interiors project"></div>
+<figcaption><span class="g-no">11</span><span class="g-title">Partition Unit with Planters</span><span class="g-room">Kitchen</span></figcaption>
+</figure>
+<figure class="g-item half portrait offset fu">
+<div class="g-frame"><img src="gallery-12.jpg" width="1200" height="1599" loading="lazy" alt="Kitchen with Pendant Light - Kitchen, RV Interiors project"></div>
+<figcaption><span class="g-no">12</span><span class="g-title">Kitchen with Pendant Light</span><span class="g-room">Kitchen</span></figcaption>
+</figure>
+<figure class="g-item full fu">
+<div class="g-frame"><img src="gallery-13.jpg" width="1599" height="1200" loading="lazy" alt="Modular Kitchen, Wide View - Kitchen, RV Interiors project"></div>
+<figcaption><span class="g-no">13</span><span class="g-title">Modular Kitchen, Wide View</span><span class="g-room">Kitchen</span></figcaption>
+</figure>
+<figure class="g-item half portrait fu">
+<div class="g-frame"><img src="gallery-14.jpg" width="1200" height="1599" loading="lazy" alt="Partition Unit, Front View - Kitchen, RV Interiors project"></div>
+<figcaption><span class="g-no">14</span><span class="g-title">Partition Unit, Front View</span><span class="g-room">Kitchen</span></figcaption>
+</figure>
+<figure class="g-item half portrait offset fu">
+<div class="g-frame"><img src="gallery-15.jpg" width="1200" height="1599" loading="lazy" alt="Wall Units &amp; Hob Area - Kitchen, RV Interiors project"></div>
+<figcaption><span class="g-no">15</span><span class="g-title">Wall Units &amp; Hob Area</span><span class="g-room">Kitchen</span></figcaption>
+</figure>
+<figure class="g-item half portrait fu">
+<div class="g-frame"><img src="gallery-16.jpg" width="1200" height="1599" loading="lazy" alt="Breakfast Counter - Kitchen, RV Interiors project"></div>
+<figcaption><span class="g-no">16</span><span class="g-title">Breakfast Counter</span><span class="g-room">Kitchen</span></figcaption>
+</figure>
+<figure class="g-item half portrait offset fu">
+<div class="g-frame"><img src="gallery-17.jpg" width="1200" height="1599" loading="lazy" alt="Marble Top Dining Table - Dining Area, RV Interiors project"></div>
+<figcaption><span class="g-no">17</span><span class="g-title">Marble Top Dining Table</span><span class="g-room">Dining Area</span></figcaption>
+</figure>
+<figure class="g-item half portrait fu">
+<div class="g-frame"><img src="gallery-18.jpg" width="1200" height="1599" loading="lazy" alt="Vanity with LED Mirror - Wash Area, RV Interiors project"></div>
+<figcaption><span class="g-no">18</span><span class="g-title">Vanity with LED Mirror</span><span class="g-room">Wash Area</span></figcaption>
+</figure>
+<figure class="g-item half portrait offset fu">
+<div class="g-frame"><img src="gallery-19.jpg" width="1200" height="1599" loading="lazy" alt="Staircase &amp; Foyer - Staircase, RV Interiors project"></div>
+<figcaption><span class="g-no">19</span><span class="g-title">Staircase &amp; Foyer</span><span class="g-room">Staircase</span></figcaption>
+</figure>
+<figure class="g-item half portrait fu">
+<div class="g-frame"><img src="gallery-20.jpg" width="1200" height="1599" loading="lazy" alt="TV Unit with Fluted Partition - Living Room, RV Interiors project"></div>
+<figcaption><span class="g-no">20</span><span class="g-title">TV Unit with Fluted Partition</span><span class="g-room">Living Room</span></figcaption>
+</figure>
+<figure class="g-item half portrait offset fu">
+<div class="g-frame"><img src="gallery-21.jpg" width="1200" height="1599" loading="lazy" alt="L-Shaped Sofa Lounge - Living Room, RV Interiors project"></div>
+<figcaption><span class="g-no">21</span><span class="g-title">L-Shaped Sofa Lounge</span><span class="g-room">Living Room</span></figcaption>
+</figure>
+<figure class="g-item half fu">
+<div class="g-frame"><img src="gallery-22.jpg" width="1599" height="1200" loading="lazy" alt="Arched Wall Niche - Living Room, RV Interiors project"></div>
+<figcaption><span class="g-no">22</span><span class="g-title">Arched Wall Niche</span><span class="g-room">Living Room</span></figcaption>
+</figure>
+<figure class="g-item half fu">
+<div class="g-frame"><img src="gallery-23.jpg" width="1599" height="1200" loading="lazy" alt="Bed with Upholstered Headboard - Bedroom, RV Interiors project"></div>
+<figcaption><span class="g-no">23</span><span class="g-title">Bed with Upholstered Headboard</span><span class="g-room">Bedroom</span></figcaption>
+</figure>
+<figure class="g-item full fu">
+<div class="g-frame"><img src="gallery-24.jpg" width="1599" height="1200" loading="lazy" alt="Marble Finish TV Wall - Living Room, RV Interiors project"></div>
+<figcaption><span class="g-no">24</span><span class="g-title">Marble Finish TV Wall</span><span class="g-room">Living Room</span></figcaption>
+</figure>
+<figure class="g-item half tall fu">
+<div class="g-frame"><img src="gallery-25.jpg" width="720" height="1504" loading="lazy" alt="Prayer Unit with LED Backlight - Prayer Area, RV Interiors project"></div>
+<figcaption><span class="g-no">25</span><span class="g-title">Prayer Unit with LED Backlight</span><span class="g-room">Prayer Area</span></figcaption>
+</figure>
+<figure class="g-item half tall offset fu">
+<div class="g-frame"><img src="gallery-26.jpg" width="720" height="1504" loading="lazy" alt="TV Wall with Wooden Fluting - Living Room, RV Interiors project"></div>
+<figcaption><span class="g-no">26</span><span class="g-title">TV Wall with Wooden Fluting</span><span class="g-room">Living Room</span></figcaption>
+</figure>
+<figure class="g-item half portrait fu">
+<div class="g-frame"><img src="gallery-27.jpg" width="1200" height="1599" loading="lazy" alt="Display Unit with Mirror Backsplash - Dining Area, RV Interiors project"></div>
+<figcaption><span class="g-no">27</span><span class="g-title">Display Unit with Mirror Backsplash</span><span class="g-room">Dining Area</span></figcaption>
+</figure>
+</div>
+</div>
+</section>
 <footer class="foot" id="contact">
 <div class="foot-inner">
 <div><img src="logo.png" alt="RV Interiors"><p>Interior design and contracting for homes and workspaces in Kochi and across Kerala.</p><div class="foot-social"><a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8.5h2.5V5H14c-2 0-3.5 1.5-3.5 3.5V11H8v3.5h2.5V21H14v-6.5h2.5L17 11h-3V8.8c0-.2.1-.3.3-.3z"/></svg></a><a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4.5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.8" cy="7.2" r=".6"/></svg></a></div></div>
@@ -161,6 +309,9 @@ document.querySelectorAll('.foot-inner>div').forEach((el,i)=>el.style.setPropert
 document.querySelectorAll('.foot .fu').forEach(el=>svObs.observe(el));
 const slObs=new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');o.unobserve(e.target)}}),{threshold:.2});
 document.querySelectorAll('.sl,.sr').forEach(el=>slObs.observe(el));
+const gObs=new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');o.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.g-side .fu').forEach((el,i)=>{el.style.setProperty('--d',(i*.12)+'s');gObs.observe(el)});
+document.querySelectorAll('.g-item').forEach(el=>{const i=[...el.parentNode.children].indexOf(el);el.style.setProperty('--d',(el.classList.contains('half')&&el.previousElementSibling&&el.previousElementSibling.classList.contains('half')?.14:0)+'s');gObs.observe(el)});
 const head=document.getElementById('head'),b=document.querySelector('.burger'),m=document.getElementById('menu');
 const onScroll=()=>head.classList.toggle('scrolled',window.scrollY>40);
 addEventListener('scroll',onScroll,{passive:true});onScroll();
